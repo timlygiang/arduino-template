@@ -1,0 +1,13 @@
+# Arduino build files
+build/
+*.hex
+*.elf
+*.o
+
+# Neovim
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
