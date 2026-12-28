@@ -1,6 +1,6 @@
 # Arduino Intro
 
-This repo is going to serve as both my intro project into building arduino projects as well as a template to start new projects.
+This repo is going to serve as a template to start new projects.
 
 # MakeFile Configuration
 
